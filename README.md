@@ -1,1 +1,1 @@
-# -JAR-Label-design-client-samples
+# JAR-Label-design-client-samples
